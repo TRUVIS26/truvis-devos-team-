@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "vm": 1632017,
+  "observed": "2026-12-06",
+  "registry": "/srv/truvis/registry/vps-1632017",
+  "composeProjects": 10,
+  "composeRunning": 14,
+  "composeExitedSuccessful": 1,
+  "standalone": [
+    {
+      "name": "embex-test-db",
+      "state": "running",
+      "product": "embex",
+      "decision": "protect; verify owner and active test lifecycle"
+    }
+  ],
+  "unattachedVolumes": [
+    {
+      "name": "emx-software-emulator-1204_emulator_sdk",
+      "mib": 4781,
+      "decision": "hold until AVD and QA home state ownership and recovery verified"
+    },
+    {
+      "name": "emx-pipeline-qa-backups",
+      "mib": 71,
+      "decision": "protect backup"
+    },
+    {
+      "name": "emx-pipeline-work",
+      "mib": 43,
+      "decision": "hold until checkout and uncommitted changes verified"
+    },
+    {
+      "name": "truvis-crm_truvis_crm_postgres_data",
+      "mib": 1,
+      "decision": "protect data"
+    },
+    {
+      "name": "traefik-letsencrypt",
+      "mib": 1,
+      "decision": "protect certificate storage"
+    }
+  ],
+  "archive": {
+    "path": "/docker/.archive/20261206-cleanup",
+    "mib": 1134,
+    "largest": "paperclip-po0p",
+    "decision": "retain until contents, recovery and retention verified"
+  },
+  "protected": [
+    {
+      "product": "emiralx",
+      "volumes": [
+        "emx-pipeline-artifacts",
+        "emx-qa108-live-gateway-config-1205",
+        "truvis-emiralx-git-preflight-20261204_deploy_identity",
+        "emx-qa108-checkout-1205",
+        "emx-qa108-persistent-db-1205",
+        "emx-qa108-mobile-test-checkout-1205",
+        "truvis-emiralx-android-toolchain-20261204_sdk"
+      ]
+    },
+    {
+      "product": "embex",
+      "volumes": [
+        "embex_embex-uploads",
+        "embex_embex-pgdata"
+      ],
+      "standalone": "embex-test-db"
+    },
+    {
+      "product": "g9x",
+      "volumes": [
+        "infra_g9x_pgdata"
+      ]
+    },
+    {
+      "product": "amna",
+      "volumes": [
+        "mcp_server_falkordb_data"
+      ]
+    },
+    {
+      "product": "automation",
+      "volumes": [
+        "n8n-v1ri_n8n_data"
+      ]
+    },
+    {
+      "product": "corporate-infrastructure",
+      "volumes": [
+        "traefik_traefik-letsencrypt"
+      ]
+    },
+    {
+      "product": "unclassified",
+      "volumes": [
+        "postgresql-5g9h_postgres_data"
+      ]
+    }
+  ],
+  "notes": [
+    "Inventory from read-only Docker metadata and directory measurements; rounded MiB, not backup completeness.",
+    "No current Compose file (ten checked) names old emulator volume; no default-branch GitHub code search hit. Future or archived workflows not ruled out.",
+    "Do not remove any volume by name alone. Use Docker-supported deletion only after owner, restore and idle gates. No global prune."
+  ]
+}
