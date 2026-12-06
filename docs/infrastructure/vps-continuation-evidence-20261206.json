@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "vm": 1632017,
+  "checked_at": "2026-12-06T13:49:39Z",
+  "source_commit": "ba5ad5f52d8dc88d43348627d3be04ef311faadb",
+  "issue": 12,
+  "status": "blocked_pending_authorized_host_access",
+  "projects": [
+    {
+      "name": "download",
+      "state": "running",
+      "containers": [
+        {
+          "id": "0058646ee2af",
+          "name": "emx-downloads",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "embex",
+      "state": "running",
+      "containers": [
+        {
+          "id": "7dac920bf6cd",
+          "name": "embex-api-1",
+          "state": "running",
+          "health": ""
+        },
+        {
+          "id": "b2569245d668",
+          "name": "embex-db-1",
+          "state": "running",
+          "health": "healthy"
+        },
+        {
+          "id": "d4bf2f57744b",
+          "name": "embex-worker-1",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "emiralx-dev",
+      "state": "running",
+      "containers": [
+        {
+          "id": "cb49e72825d7",
+          "name": "emiralx-dev",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "emx-qa108-private-api-1205",
+      "state": "running",
+      "containers": [
+        {
+          "id": "ace1a7d6bc89",
+          "name": "emx-qa108-private-api-1205-api-1",
+          "state": "running",
+          "health": "healthy"
+        },
+        {
+          "id": "7c9c1a7f3b6b",
+          "name": "emx-qa108-private-api-1205-gateway-1",
+          "state": "running",
+          "health": ""
+        },
+        {
+          "id": "004986e8cf85",
+          "name": "emx-qa108-private-api-1205-prepare-1",
+          "state": "exited",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "infra",
+      "state": "running",
+      "containers": [
+        {
+          "id": "8591ed627ada",
+          "name": "g9x-postgres",
+          "state": "running",
+          "health": "healthy"
+        }
+      ]
+    },
+    {
+      "name": "mcp_server",
+      "state": "running",
+      "containers": [
+        {
+          "id": "c89a92614fb1",
+          "name": "mcp_server-falkordb-1",
+          "state": "running",
+          "health": "healthy"
+        },
+        {
+          "id": "49a89d5a056e",
+          "name": "mcp_server-graphiti-mcp-1",
+          "state": "running",
+          "health": "healthy"
+        }
+      ]
+    },
+    {
+      "name": "n8n-v1ri",
+      "state": "running",
+      "containers": [
+        {
+          "id": "bece3d9d44fe",
+          "name": "n8n-v1ri-n8n-1",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "oauth-receiver",
+      "state": "running",
+      "containers": [
+        {
+          "id": "cb6981828dec",
+          "name": "truvis-oauth",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "postgresql-5g9h",
+      "state": "running",
+      "containers": [
+        {
+          "id": "f66a7060f248",
+          "name": "postgresql-5g9h-postgresql-1",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "traefik",
+      "state": "running",
+      "containers": [
+        {
+          "id": "312f37ed696f",
+          "name": "traefik-traefik-1",
+          "state": "running",
+          "health": ""
+        }
+      ]
+    },
+    {
+      "name": "truvis-emiral-git-preflight-20261206",
+      "state": "stopped",
+      "containers": [
+        {
+          "id": "0b572a57e26d",
+          "name": "truvis-emiral-git-preflight-20261206-keygen-1",
+          "state": "exited",
+          "health": ""
+        }
+      ]
+    }
+  ],
+  "metric_sample": {
+    "timestamp": "2026-12-06T13:00:00.000Z",
+    "cpu_percent": 75.86,
+    "memory_used_bytes": 3716550656,
+    "memory_total_bytes": 8589934592,
+    "disk_used_bytes": 64104755200
+  },
+  "provider_backup_ids": [
+    {
+      "id": 62910009,
+      "created_at": "2026-12-06T12:14:42Z"
+    },
+    {
+      "id": 62725582,
+      "created_at": "2026-12-05T10:30:12Z"
+    },
+    {
+      "id": 62584614,
+      "created_at": "2026-12-04T09:55:25Z"
+    },
+    {
+      "id": 62440388,
+      "created_at": "2026-12-03T08:46:53Z"
+    },
+    {
+      "id": 61603622,
+      "created_at": "2026-11-27T14:06:11Z"
+    }
+  ],
+  "provider_snapshot": {
+    "id": 496008,
+    "created_at": "2026-12-06T10:05:17Z",
+    "expires_at": "2026-12-07T10:05:17Z",
+    "application_consistent": false,
+    "restore_verified": false
+  },
+  "firewall": {
+    "attached_group": null,
+    "staged_group": 419457,
+    "staged_tcp_ports": [
+      22,
+      80,
+      443
+    ],
+    "host_firewall_verified": false
+  },
+  "external_probes": [
+    {
+      "url": "https://n8n-v1ri.srv1632017.hstgr.cloud/healthz",
+      "status": 200
+    },
+    {
+      "url": "https://qa.emiral.app/health",
+      "status": 200
+    },
+    {
+      "url": "https://api.truvis.ae/healthz",
+      "status": 503,
+      "interpretation": "Failure on probe path; originating layer not established"
+    },
+    {
+      "url": "https://ai.embex.ae/engine/v1/health",
+      "status": 403,
+      "interpretation": "Source-restricted route; this external probe does not establish backend failure"
+    }
+  ],
+  "health_gate": {
+    "source": "scripts/vps-healthcheck.cjs",
+    "executed": false,
+    "reason": "Provider reported deployment action success but no health-check container appeared; logs API reported project not found",
+    "temporary_project": "truvis-maintenance-healthgate-20261206",
+    "temporary_project_removed": true,
+    "removal_action": 130157124
+  },
+  "concurrent_work": {
+    "embex_pr": "https://github.com/TRUVIS26/Embex-/pull/29",
+    "protected_foreign_project": "truvis-emiral-git-preflight-20261206"
+  },
+  "access": {
+    "existing_remote_public_key_names": [
+      "truvis-devops",
+      "truvis"
+    ],
+    "local_ssh_agent": false,
+    "local_user_ssh_directory": false,
+    "new_public_key_registered": false
+  },
+  "new_build_performed": false,
+  "new_product_backup_created": false,
+  "new_restore_test_performed": false
+}
