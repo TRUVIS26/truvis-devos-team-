@@ -38,7 +38,7 @@ async function checkHttp(name,port,p){
  result.http.push({name,status:r.status});if(r.status!==200)fail(name+': HTTP health failed');
 }
 async function delivery(){
- const entries=Object.entries(JSON.parse(fs.readFileSync(path.join(artifacts,'published.json'),'utf8')))).filter(([k,v])=>/^[A-Za-z0-9_-]+$/.test(k)&&Number.isSafeInteger(v)&&v>0);
+ const entries=Object.entries(JSON.parse(fs.readFileSync(path.join(artifacts,'published.json'),'utf8'))).filter(([k,v])=>/^[A-Za-z0-9_-]+$/.test(k)&&Number.isSafeInteger(v)&&v>0);
  if(!entries.length){fail('No published build');return}
  const build=Math.max(...entries.map(([,v])=>v));const matches=entries.filter(([,v])=>v===build);
  if(matches.length!==1){fail('Ambiguous published build');return}
